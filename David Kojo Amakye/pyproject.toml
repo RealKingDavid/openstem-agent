@@ -1,0 +1,29 @@
+[project]
+name = "openstem-agent"
+version = "0.1.0"
+description = "An open-source AI research assistant for STEM resources from GitHub and educational sources."
+authors = [{ name = "Your Name" }]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "requests",
+    "python-dotenv"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+    "black",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.black]
+line-length = 100
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
