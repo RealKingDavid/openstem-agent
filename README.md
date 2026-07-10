@@ -35,6 +35,10 @@ pytest
 - `examples/` - Example scripts
 - `scripts/` - Utility scripts
 
+
+## Current Direction
+This project is a foundation for an AI-powered research assistant that could eventually integrate an LLM, retrieve data from multiple sources, and answer user questions conversationally. 
+
 ## License
 
 MIT
